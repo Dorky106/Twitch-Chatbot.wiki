@@ -1,4 +1,4 @@
-This will happen from time to time.
+This will happen from time to time. The auto refresh in the code doesn't seem to want to work...
 
 If this happens go to twitchtokengenerator.com scroll to the bottom and put your refresh token in the refresh access token section.
 
