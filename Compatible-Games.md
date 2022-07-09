@@ -1,6 +1,6 @@
 List of currently compatible games
-* Grim Dawn
-* Last Epoch
-* Path of Exile
-* Torch Light 2
-* Wolcen: Lords of Mayhem
+* Grim Dawn "GRIMDAWN"
+* Last Epoch "LASTEPOCH"
+* Path of Exile "PATHOFEXILE"
+* Torch Light 2 "TORCHLIGHT2"
+* Wolcen: Lords of Mayhem "WOLCENLORDSOFMAYHEM"
