@@ -19,3 +19,18 @@ Making a custom twitch account to be your bot is up to you.
 * Can get the ID here https://www.streamweasels.com/tools/convert-twitch-username-to-user-id/
 * Channel name is just the name of the channel your streaming from
 * Bot name is just either your twitch name or a bot account you made for this.
+
+## Stream Raiders
+* Just put a message after STREAMRAIDER_MSG: of what you want viewers to see every 15 mins
+* Include !streamraiders in your stream title
+
+## Shoutouts
+* Automatically shouts out listed viewers once per bot reset upon their first message.
+* Include the user's name in the Input.txt file after SHOUTOUT:
+
+## Builds
+* For builds to currently show up the game must be in the game compatibility list
+* Builds must be put in as <BuildName>:<Link to Build> after <GAMENAME>:
+* Build name should be all one word
+* Build name should be included in stream title after a hashtag
+* How game names are written is in the game compatibility list inside quotes
